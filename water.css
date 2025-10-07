@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #d0f0ff, #a2e4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.1);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  color: #0077ff;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.recommendation-box {
+  background: #f0faff;
+  border: 1px solid #0077ff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.recommendation-box h2 {
+  color: #0077ff;
+  margin: 0;
+}
+
+.note {
+  font-size: 12px;
+  color: #888;
+}
+
+.summary {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.summary h3 {
+  color: #0077ff;
+  margin-bottom: 10px;
+}
+
+.summary ul {
+  padding-left: 20px;
+  color: #333;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn {
+  background: #0077ff;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #005fcc;
+}
+
+.logout {
+  background: #ff4d4d;
+}
+
+.logout:hover {
+  background: #cc0000;
+}

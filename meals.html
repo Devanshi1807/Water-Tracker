@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HydroTrack - Meals</title>
+  <link rel="stylesheet" href="meals.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Meal Tracker</h1>
+    <p class="subtitle">Add your meals to calculate total calorie intake</p>
+
+    <div class="input-group">
+      <label for="meal">Meal Name</label>
+      <input type="text" id="meal" placeholder="e.g., Breakfast">
+    </div>
+
+    <div class="input-group">
+      <label for="calories">Calories</label>
+      <input type="number" id="calories" placeholder="e.g., 300">
+    </div>
+
+    <div class="btn-container">
+      <button id="addMeal" class="btn">Add Meal</button>
+      <button id="viewWater" class="btn">View Water Requirement</button>
+      <button id="logoutBtn" class="btn logout">Logout</button>
+    </div>
+
+    <div class="summary">
+      <h3>Total Calories Consumed: <span id="totalCalories">0</span> kcal</h3>
+    </div>
+  </div>
+
+  <script src="meals.js"></script>
+</body>
+</html>

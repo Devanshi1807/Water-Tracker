@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HydroTrack - Water Requirement</title>
+  <link rel="stylesheet" href="water.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Water Requirement Summary</h1>
+    <p class="subtitle">Based on your calorie intake and body weight</p>
+
+    <div class="recommendation-box">
+      <h2>Your Recommended Daily Water Intake:</h2>
+      <p><span id="waterIntake">0</span> liters/day</p>
+    </div>
+
+    <div class="summary">
+      <h3>User Information:</h3>
+      <ul>
+        <li><strong>Name:</strong> <span id="userName">-</span></li>
+        <li><strong>Age:</strong> <span id="userAge">-</span></li>
+        <li><strong>Gender:</strong> <span id="userGender">-</span></li>
+        <li><strong>Weight:</strong> <span id="userWeight">-</span> kg</li>
+        <li><strong>Total Calories:</strong> <span id="totalCalories">0</span> kcal</li>
+      </ul>
+    </div>
+
+    <div class="btn-container">
+      <a href="meals.html" class="btn">Back to Meals</a>
+      <a href="index.html" id="logoutBtn" class="btn logout">Logout</a>
+    </div>
+  </div>
+
+  <script src="water.js"></script>
+</body>
+</html>
